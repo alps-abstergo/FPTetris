@@ -25,7 +25,7 @@ DPAD center/menu - pause
 
 适用于android功能手机平台的俄罗斯方块游戏
 
-###控制装置
+### 控制装置
 
 DPAD上旋转件
 
