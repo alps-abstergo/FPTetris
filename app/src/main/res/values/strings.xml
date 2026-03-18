@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Tetris</string>
+    <string name="pass_level">You have passed this level. Your current score is: %d. Would you like to enter the next level?</string>
+    <string name="end_level">Superb! You have passed the highest level of this game, you score is: %d. Nothing is impossible for a willing heart!1</string>
+    <string name="game_over">Game Over.\nYour score is %d.</string>
+    <string name="enter_name">Please type name</string>
+    <string name="yes_button">Yes</string>
+    <string name="no_button">No</string>
+</resources>
